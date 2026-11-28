@@ -1,10 +1,10 @@
 cask "manga-downloader-app" do
-  version "25.5.0"
-  sha256 "d6981a71544575f29eec521e9053203755340e334101dd7f40e3e1726ddac62b"
+  version "26.0.0"
+  sha256 "e1107ce6a84d8235d94119f392677d4acb363dd46aa1a23972ae836420b551e0"
 
   url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-gui-v#{version}-darwin-universal.zip"
   name "Manga Downloader"
-  desc "Download manga chapters to CBZ, CBR or EPUB files"
+  desc "Download manga chapters to CBZ, CBR, EPUB or PDF files"
   homepage "https://mangadownloader.cat/"
 
   livecheck do
