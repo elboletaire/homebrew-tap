@@ -1,8 +1,8 @@
 cask "manga-downloader-app" do
-  version "26.0.0"
-  sha256 "e1107ce6a84d8235d94119f392677d4acb363dd46aa1a23972ae836420b551e0"
+  version "26.1.0"
+  sha256 "6012c03e812f4cde9d3cba954adc13e958ca7e32190e654f6595b556c5230f14"
 
-  url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-gui-v#{version}-darwin-universal.zip"
+  url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-gui-v#{version}-darwin-universal.dmg"
   name "Manga Downloader"
   desc "Download manga chapters to CBZ, CBR, EPUB or PDF files"
   homepage "https://mangadownloader.cat/"
@@ -31,9 +31,4 @@ cask "manga-downloader-app" do
     "~/Library/Saved Application State/com.github.elboletaire.mangadownloader.savedState",
     "~/Library/WebKit/com.github.elboletaire.mangadownloader",
   ]
-
-  caveats <<~EOS
-    Manga Downloader is not notarized yet, so macOS blocks it the first time it opens.
-    Go to System Settings > Privacy & Security and click "Open Anyway".
-  EOS
 end
