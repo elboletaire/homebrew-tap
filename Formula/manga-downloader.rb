@@ -1,7 +1,7 @@
 class MangaDownloader < Formula
   desc "Download manga chapters from supported sites into CBZ, CBR, EPUB or PDF files"
   homepage "https://mangadownloader.cat/"
-  version "26.1.0"
+  version "27.0.0"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -12,22 +12,22 @@ class MangaDownloader < Formula
   on_macos do
     on_arm do
       url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-v#{version}-darwin-arm64.tar.gz"
-      sha256 "93f6b87764cb2b5dbf735955a9351eba6f27e4e51169fca70b8b175eeb7fde1d"
+      sha256 "65cc8c3879497ff78fc82b355f2b269dc79f7615569168fae119855d5bb0d1ca"
     end
     on_intel do
       url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-v#{version}-darwin-amd64.tar.gz"
-      sha256 "5e6295f5ee473d55769fc945cf7f51e48c0d7d01f8963c8dddec748b05ad91fb"
+      sha256 "651271a6f9dd1262ef0cf5b75df4d5cb6b3b712f7cd552c1491ceea9ff74dd05"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-v#{version}-linux-arm64.tar.gz"
-      sha256 "c56a65cc722a4f6681e1525ae5bf46406264441f4b1365f0721a1bf10805a170"
+      sha256 "dcb2faf5f23c879506073cd4b2502e26de0699c8eabe83723adb965f865e8910"
     end
     on_intel do
       url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-v#{version}-linux-amd64.tar.gz"
-      sha256 "d825bcf96de32e59e1e99ebb85199d461a55a0689f4eab7c8edbc246bebd6174"
+      sha256 "4a4f32caa88186fd74435489826511709157d4de9f7f42036976a147a6b0a2b2"
     end
   end
 
