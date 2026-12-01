@@ -1,6 +1,6 @@
 cask "manga-downloader" do
-  version "26.1.0"
-  sha256 "6012c03e812f4cde9d3cba954adc13e958ca7e32190e654f6595b556c5230f14"
+  version "27.0.0"
+  sha256 "4380bd76a2b615c8f2739e93a7c5277f9b31a576c847e81eea77fd1e46fe63c0"
 
   url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-gui-v#{version}-darwin-universal.dmg"
   name "Manga Downloader"
