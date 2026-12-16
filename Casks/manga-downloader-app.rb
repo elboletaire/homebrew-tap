@@ -1,6 +1,6 @@
 cask "manga-downloader-app" do
-  version "28.2.0"
-  sha256 "c5e438426e69f119e423893e6eae95351cfbffaed61359713bb7e3826d1b9547"
+  version "29.0.0"
+  sha256 "e1721f99bf5c81d26ba119656a02d31489be39ca15b21d50f454f3179a46b3f7"
 
   url "https://github.com/elboletaire/manga-downloader/releases/download/v#{version}/manga-downloader-gui-v#{version}-darwin-universal.dmg"
   name "Manga Downloader"
@@ -14,7 +14,7 @@ cask "manga-downloader-app" do
 
   # Both casks install the same app and binary, so they can't be installed together.
   conflicts_with cask: "elboletaire/tap/manga-downloader"
-  depends_on :macos
+  depends_on macos: ">= :monterey"
 
   app "Manga Downloader.app"
   # `manga-downloader ui` looks for manga-downloader-gui next to the CLI or on
